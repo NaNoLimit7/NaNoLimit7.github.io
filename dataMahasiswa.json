@@ -1,0 +1,19 @@
+{
+    "jadwal": [
+        {
+            "matkul": "Pemrograman SQL",
+            "hari": "Senin",
+            "jam": "07:00",
+            "ruangan": "F2.5",
+            "dosen": "Ir. Satrio Agung Wicaksono, S.Kom., M.Kom",
+            "sks": 2
+        }
+    ],
+    "tugas": [
+        {
+            "nama": "Pemrograman SQL - insert table",
+            "deadline": "2025-09-22",
+            "selesai": false
+        }
+    ]
+}

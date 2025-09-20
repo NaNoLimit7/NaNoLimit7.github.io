@@ -1,0 +1,169 @@
+body {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  background: #ffffff;
+}
+
+h1 {
+  text-align: center;
+}
+
+.card {
+  background-image: linear-gradient(to right, #3674B5, #578FCA);
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  box-shadow: -5px 0px 10px rgba(0, 0, 0, 0.1), 5px 0px 10px rgba(0, 0, 0, 0.1),
+    0px -5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card-jadwal {
+  text-align: center;
+  background-image: linear-gradient(to right, #3674B5, #578FCA);
+  width: 300px;
+  height: 340px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  padding-top: 10px;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  box-shadow: -5px 0px 10px rgba(0, 0, 0, 0.1), 5px 0px 10px rgba(0, 0, 0, 0.1),
+    0px -5px 10px rgba(0, 0, 0, 0.1);
+  /* align-content: center; */
+  input {
+    margin-bottom: 14px;
+    border-width: 3px;
+    border: 3px solid #BDB395;
+    border-radius: 25px;
+    height: 20px;
+    padding: 0px 10px 0px 10px;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+  }
+  button {
+  width: 175px;
+  height: 20px;
+  margin-left: auto;
+  margin-top: 16px;
+  color: #000000;
+  background-color: #D1F8EF;
+  font-family: "Poppins", sans-serif;
+  border-radius: 20px;
+  font-weight: 700;
+  border-color: transparent;
+}
+}
+
+.card-tugas {
+  text-align: center;
+  background-image: linear-gradient(to right, #3674B5, #578FCA);
+  width: 350px;
+  height: 230px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  box-shadow: -5px 0px 10px rgba(0, 0, 0, 0.1), 5px 0px 10px rgba(0, 0, 0, 0.1),
+    0px -5px 10px rgba(0, 0, 0, 0.1);
+  align-content: center;
+  input {
+    margin-bottom: 14px;
+    border-width: 3px;
+    border: 3px solid #BDB395;
+    border-radius: 25px;
+    height: 20px;
+    padding: 0px 10px 0px 10px;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+  }
+
+  button {
+  width: 135px;
+  height: 20px;
+  margin-left: auto;
+  margin-top: 16px;
+  color: #000000;
+  background-color: #D1F8EF;
+  font-family: "Poppins", sans-serif;
+  border-radius: 20px;
+  font-weight: 700;
+  border-color: transparent;
+}
+}
+
+.dashboard {
+  background-image: linear-gradient(to right, #3674B5, #578FCA);
+  width: 700px;
+  height: 230px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 10px;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  box-shadow: -5px 0px 10px rgba(0, 0, 0, 0.1), 5px 0px 10px rgba(0, 0, 0, 0.1),
+    0px -5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.semua-jadwal{
+  background-image: linear-gradient(to right, #3674B5, #578FCA);
+  width: 800px;
+  height: 230px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 10px;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  box-shadow: -5px 0px 10px rgba(0, 0, 0, 0.1), 5px 0px 10px rgba(0, 0, 0, 0.1),
+    0px -5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.semua-tugas{
+  background-image: linear-gradient(to right, #3674B5, #578FCA);
+  width: 600px;
+  height: 360px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 10px;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  box-shadow: -5px 0px 10px rgba(0, 0, 0, 0.1), 5px 0px 10px rgba(0, 0, 0, 0.1),
+    0px -5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.alert {
+  color: rgb(243, 240, 60);
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+h3 {
+  margin-top: 10px;
+}
